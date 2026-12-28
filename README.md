@@ -20,6 +20,10 @@ A research prototype investigating MID-02: whether a final variable charge can b
 
 **Do not use this prototype with production funds.** It is not audited and is not an official Mastercard or x402 product. It does not implement fair exchange, zero-knowledge private metering, or proof verification inside a smart contract. No proprietary materials are included.
 
+## 2026-12-29 milestone update
+
+The original source was recovered locally from its Git bundle and all 25 regression tests passed again. This remote repository is still a partial upload; the commands below require the original source bundle until restoration is complete. Real MPC-TLS and official x402 SDK execution remain blocked by unavailable Rust tools and dependency/network access. See [run evidence](results/2026-12-29-milestones-1-2.md). Run `bash integration/preflight.sh` to check prerequisites without broadcasting transactions.
+
 ## 1. Run the tested local prototype
 
 Python 3.11+ recommended. The bundled test results were obtained using Python 3.13.5 and the versions recorded in `results/environment.json`.
